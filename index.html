@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio showcasing my projects, skills, and experience">
+    <title>Rohit Naduvinamni - Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">RN</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Rohit Naduvinamni</h1>
+            <p class="hero-subtitle">Full Stack Developer & Creative Technologist</p>
+            <p class="hero-description">I craft beautiful, functional digital experiences with modern web technologies</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
+        <div class="hero-decoration"></div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="profile-img-wrapper">
+                        <img src="Gemini_Generated_Image_trh17itrh17itrh1 (2).png" alt="Profile Photo" class="profile-img">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>I'm a passionate full-stack developer with 2+ years of experience building web applications that solve real problems. I specialize in creating intuitive user interfaces combined with robust backend solutions.</p>
+                    <p>My journey in tech started with curiosity about how things work. Today, I'm committed to writing clean, maintainable code and staying updated with the latest industry trends.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-controls">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card" data-category="web">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-featured online marketplace with user authentication, product management, and secure payment integration.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="category-badge">Web App</span>
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>Collaborative task management tool with real-time updates, team collaboration features, and intuitive dashboard.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Tailwind</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="category-badge">Web App</span>
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="design">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="project-content">
+                        <h3>Social Analytics Dashboard</h3>
+                        <p>Data visualization platform providing insights into social media performance with interactive charts and reports.</p>
+                        <div class="project-tags">
+                            <span class="tag">D3.js</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="category-badge">Design</span>
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="backend">
+                    <div class="project-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <div class="project-content">
+                        <h3>Content Management System</h3>
+                        <p>Headless CMS with customizable content blocks, version control, and API-first architecture for modern web apps.</p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">GraphQL</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="category-badge">Backend</span>
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                    <div class="project-content">
+                        <h3>Portfolio Generator</h3>
+                        <p>Automated portfolio creation tool that generates professional portfolios from simple data input with customizable themes.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Stripe</span>
+                            <span class="tag">AWS</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="category-badge">Web App</span>
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="design">
+                    <div class="project-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                    <div class="project-content">
+                        <h3>UI Component Library</h3>
+                        <p>Comprehensive design system with reusable components, documentation, and accessibility guidelines for consistent design.</p>
+                        <div class="project-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">Storybook</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="category-badge">Design</span>
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <ul class="skill-list">
+                        <li>React </li>
+                        <li>JavaScript </li>
+                        <li>HTML & CSS</li>
+                        <li>Responsive Design</li>
+                        <li>UI/UX Implementation</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <ul class="skill-list">
+                        <li>Java</li>
+                        <li>JavaScript</li>
+                        <li>RESTful APIs</li>
+                        <li>Server Architecture</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Databases</h3>
+                    <ul class="skill-list">
+                        <li>SQL</li>
+                        <li>MongoDB</li>
+                        <li>Database Design</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Deployment</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>Vercel</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="contact-intro">Have a project in mind? I'd love to hear from you. Get in touch and let's create something amazing.</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+
+            <div class="social-links">
+                <h3>Connect With Me</h3>
+                <ul>
+                    <li><a href="https://github.com/ROHIT343-spec" aria-label="GitHub">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/rohit-naduvinamani-026094334" aria-label="LinkedIn">LinkedIn</a></li>
+                    <li><a href="mailto:rnrohit35@gmail.com" aria-label="Email">Email</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Alex Johnson. All rights reserved.</p>
+            <p>Designed and built with care. <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script src="port.js"></script>
+</body>
+</html>
